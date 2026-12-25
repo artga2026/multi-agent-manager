@@ -1,0 +1,6 @@
+{"providers": [
+  {"name": "provider-a", "base_url": "https://api.example.com", "health_path": "/v1/models",
+   "model": "model-a", "paid": false, "api_key_env": "PROVIDER_A_API_KEY", "priority": 1},
+  {"name": "provider-b", "base_url": "https://api.example.org", "health_path": "/health",
+   "model": "model-b", "paid": true, "api_key_env": "PROVIDER_B_API_KEY", "priority": 2}
+]}
